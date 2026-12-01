@@ -15,6 +15,7 @@ INPUT_DIR = os.path.join(BASE_DIR, "content", "termine")
 OUTPUT_DIR = os.path.join(BASE_DIR, "docs", "verein", "termine")
 TURNIERE_FILE = os.path.join(BASE_DIR, "docs", "verein", "turniere", "index.md")
 JUGEND_TERMINE_FILE = os.path.join(BASE_DIR, "docs", "jugend", "termine.md")
+HIGHLIGHTS_FILE = os.path.join(BASE_DIR, "docs", "termine", "index.md")
 
 GESAMT_FILE = os.path.join(OUTPUT_DIR, "index.md")
 MATRIX_FILE = os.path.join(OUTPUT_DIR, "kalender-matrix.md")
@@ -342,6 +343,56 @@ def generate_turniere_page(kategorien_by_slug):
     f.write(content)
 
 
+def generate_highlights_page(upcoming_events, limit=4):
+  """Befüllt den Bereich zwischen START_NEXT_EVENTS und END_NEXT_EVENTS mit den nächsten Terminen."""
+  if not os.path.exists(HIGHLIGHTS_FILE):
+    return
+
+  with open(HIGHLIGHTS_FILE, "r", encoding="utf-8") as f:
+    content = f.read()
+
+  # Ferien aus den Saison-Highlights ausfiltern
+  relevant_events = [
+      ev for ev in upcoming_events if "ferien" not in ev["category"].lower()
+  ]
+  next_events = relevant_events[:limit]
+
+  if not next_events:
+    cards_md = "*Aktuell stehen keine besonderen Termine an.*"
+  else:
+    cards_lines = ['<div class="grid cards" markdown>\n']
+    for ev in next_events:
+      short_cat = get_short_category(ev["category"])
+      link_match = re.search(r"\[([^\]]+)\]\(([^)]+)\)", ev["text"])
+      if link_match:
+        title_text = link_match.group(1)
+        link_url = link_match.group(2)
+        link_md = f"\n    [Zum Beitrag]({link_url})"
+      else:
+        title_text = ev["text"]
+        link_md = ""
+
+      cards_lines.append(
+          f"-   __📅 {ev['display_date']}__\n\n"
+          f"    **{title_text}**\n\n"
+          f"    Kategorie: *{short_cat}*\n"
+          f"{link_md}\n"
+      )
+    cards_lines.append("</div>")
+    cards_md = "\n".join(cards_lines)
+
+  replacement = f"<!-- START_NEXT_EVENTS -->\n{cards_md}\n<!-- END_NEXT_EVENTS -->"
+  content = re.sub(
+      r"<!--\s*START_NEXT_EVENTS\s*-->.*?<!--\s*END_NEXT_EVENTS\s*-->",
+      replacement,
+      content,
+      flags=re.IGNORECASE | re.DOTALL,
+  )
+
+  with open(HIGHLIGHTS_FILE, "w", encoding="utf-8") as f:
+    f.write(content)
+
+
 def build_termine():
   if not os.path.exists(INPUT_DIR):
     return
@@ -502,7 +553,9 @@ def build_termine():
   # 5. Platzhalter in docs/verein/turniere/index.md befüllen
   generate_turniere_page(kategorien_by_slug)
 
+  # 6. Nächste Termine auf der Highlights-Seite befüllen
+  generate_highlights_page(upcoming_events, limit=4)
+
 
 if __name__ == "__main__":
   build_termine()
-      
