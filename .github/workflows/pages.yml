@@ -1,4 +1,4 @@
-name: Deploy MkDocs to GitHub Pages
+name: Deploy Zensical to GitHub Pages
 
 on:
   push:
@@ -22,14 +22,17 @@ jobs:
 
       - name: Install dependencies
         run: |
-          pip install mkdocs-material pyyaml reportlab
+          pip install zensical pyyaml reportlab
 
       - name: Run build script
         run: python3 build_site.py
 
-      - name: Build and deploy
-        run: |
-          git config --global user.name "github-actions[bot]"
-          git config --global user.email "github-actions[bot]@users.noreply.github.com"
-          mkdocs gh-deploy --force
+      - name: Build site with Zensical
+        run: zensical build
+
+      - name: Deploy to GitHub Pages
+        uses: peaceiris/actions-gh-pages@v4
+        with:
+          github_token: ${{ secrets.GITHUB_TOKEN }}
+          publish_dir: ./site
           
