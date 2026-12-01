@@ -1,4 +1,6 @@
 
+
+
 <!doctype html>
 <html lang="de" class="no-js">
   <head>
@@ -17,11 +19,13 @@
       
       
       
+      
+      
         
       
       
       <link rel="icon" href="../assets/images/logo.png">
-      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.8.2">
+      <meta name="generator" content="zensical-0.1.4">
     
     
       
@@ -29,10 +33,16 @@
       
     
     
-      <link rel="stylesheet" href="../assets/stylesheets/main.57a0d79d.min.css">
       
         
-        <link rel="stylesheet" href="../assets/stylesheets/palette.fb2fffe2.min.css">
+      
+      <link rel="stylesheet" href="../assets/stylesheets/modern/main.5cb9f1ba.min.css">
+      
+        
+          
+        
+        <link rel="stylesheet" href="../assets/stylesheets/modern/palette.b60ce83d.min.css">
+      
       
       
 
@@ -46,14 +56,14 @@
         
         
         <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-        <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Roboto:300,300i,400,400i,700,700i%7CRoboto+Mono:400,400i,700,700i&display=fallback">
-        <style>:root{--md-text-font:"Roboto";--md-code-font:"Roboto Mono"}</style>
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Inter:300,300i,400,400i,500,500i,700,700i%7CJetBrains+Mono:400,400i,700,700i&amp;display=fallback">
+        <style>:root{--md-text-font:"Inter";--md-code-font:"JetBrains Mono"}</style>
       
     
     
       <link rel="stylesheet" href="../stylesheets/extra.css">
     
-    <script>__md_scope=new URL("..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+    <script>__md_scope=new URL("..",location),__md_scope.pathname.endsWith("/")||(__md_scope=new URL(__md_scope.pathname+"/",location)),__md_hash=e=>[...e].reduce(((e,t)=>(e<<5)-e+t.charCodeAt(0)),0),__md_get=(e,t=localStorage,_=__md_scope)=>JSON.parse(t.getItem(_.pathname+"."+e)),__md_set=(e,t,_=localStorage,a=__md_scope)=>{try{_.setItem(a.pathname+"."+e,JSON.stringify(t))}catch(e){}},document.documentElement.setAttribute("data-platform",navigator.platform)</script>
     
       
 
@@ -74,14 +84,11 @@
     
     <input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
     <input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
-    <label class="md-overlay" for="__drawer"></label>
+    <label class="md-overlay" for="__drawer" aria-hidden="true"></label>
     <div data-md-component="skip">
-      
-        
-        <a href="#impressum" class="md-skip">
-          Zum Inhalt
-        </a>
-      
+      <a href="#__skip" class="md-skip">
+        Zum Inhalt
+      </a>
     </div>
     <div data-md-component="announce">
       
@@ -94,14 +101,15 @@
 
 <header class="md-header md-header--shadow" data-md-component="header">
   <nav class="md-header__inner md-grid" aria-label="Kopfzeile">
-    <a href=".." title="Schach in Welzheim" class="md-header__button md-logo" aria-label="Schach in Welzheim" data-md-component="logo">
+    <a href="./.." title="Schach in Welzheim" class="md-header__button md-logo" aria-label="Schach in Welzheim" data-md-component="logo">
       
-  <img src="../assets/images/logo.png" alt="logo">
+  <img src="../assets/images/logo.png" alt="Schach in Welzheim">
 
     </a>
     <label class="md-header__button md-icon" for="__drawer">
       
-      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+      <svg xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" class="lucide lucide-menu" viewBox="0 0 24 24"><path d="M4 5h16M4 12h16M4 19h16"/></svg>
+      <span class="md-visually-hidden">Navigation</span>
     </label>
     <div class="md-header__title" data-md-component="header-title">
       <div class="md-header__ellipsis">
@@ -147,43 +155,19 @@
       
         <label class="md-header__button md-icon" for="__search">
           
-          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+          <svg xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" class="lucide lucide-search" viewBox="0 0 24 24"><path d="m21 21-4.34-4.34"/><circle cx="11" cy="11" r="8"/></svg>
+          <span class="md-visually-hidden">Suche</span>
         </label>
-        <div class="md-search" data-md-component="search" role="dialog">
-  <label class="md-search__overlay" for="__search"></label>
-  <div class="md-search__inner" role="search">
-    <form class="md-search__form" name="search">
-      <input type="text" class="md-search__input" name="query" aria-label="Suche" placeholder="Suche" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
-      <label class="md-search__icon md-icon" for="__search">
-        
-        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
-        
-        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
-      </label>
-      <nav class="md-search__options" aria-label="Suche">
-        
-        <button type="reset" class="md-search__icon md-icon" title="Zurücksetzen" aria-label="Zurücksetzen" tabindex="-1">
-          
-          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
-        </button>
-      </nav>
-      
-    </form>
-    <div class="md-search__output">
-      <div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
-        <div class="md-search-result" data-md-component="search-result">
-          <div class="md-search-result__meta">
-            Suche wird initialisiert
-          </div>
-          <ol class="md-search-result__list" role="presentation"></ol>
-        </div>
-      </div>
-    </div>
-  </div>
+        <div class="md-search" data-md-component="search" role="dialog" aria-label="Suche">
+  <button type="button" class="md-search__button">
+    Suche
+  </button>
 </div>
       
     
-    
+    <div class="md-header__source">
+      
+    </div>
   </nav>
   
 </header>
@@ -209,9 +193,9 @@
 
 <nav class="md-nav md-nav--primary" aria-label="Navigation" data-md-level="0">
   <label class="md-nav__title" for="__drawer">
-    <a href=".." title="Schach in Welzheim" class="md-nav__button md-logo" aria-label="Schach in Welzheim" data-md-component="logo">
+    <a href="./.." title="Schach in Welzheim" class="md-nav__button md-logo" aria-label="Schach in Welzheim" data-md-component="logo">
       
-  <img src="../assets/images/logo.png" alt="logo">
+  <img src="../assets/images/logo.png" alt="Schach in Welzheim">
 
     </a>
     Schach in Welzheim
@@ -226,15 +210,14 @@
   
   
     <li class="md-nav__item">
-      <a href=".." class="md-nav__link">
+      <a href="./.." class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    Willkommen bei Schach in Welzheim
-  
+  Willkommen bei Schach in Welzheim
 
     
   </span>
@@ -271,8 +254,7 @@
   <span class="md-ellipsis">
     
   
-    📢 Aktuelles
-  
+  📢 Aktuelles
 
     
   </span>
@@ -282,19 +264,19 @@
             <span class="md-nav__icon md-icon"></span>
           </label>
         
-        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_2_label" aria-expanded="false">
-          <label class="md-nav__title" for="__nav_2">
-            <span class="md-nav__icon md-icon"></span>
-            
+        
+          <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_2_label" aria-expanded="false">
+            <label class="md-nav__title" for="__nav_2">
+              <span class="md-nav__icon md-icon"></span>
+              
   
-    📢 Aktuelles
-  
+  📢 Aktuelles
 
-          </label>
-          <ul class="md-nav__list" data-md-scrollfix>
-            
+            </label>
+            <ul class="md-nav__list" data-md-scrollfix>
               
                 
+                  
   
   
   
@@ -307,8 +289,7 @@
   <span class="md-ellipsis">
     
   
-    Übersicht
-  
+  Übersicht
 
     
   </span>
@@ -319,10 +300,10 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -335,8 +316,7 @@
   <span class="md-ellipsis">
     
   
-    Nach Themen
-  
+  Nach Themen
 
     
   </span>
@@ -347,10 +327,10 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -363,8 +343,7 @@
   <span class="md-ellipsis">
     
   
-    Klassenerhalt und Abstieg
-  
+  Klassenerhalt und Abstieg
 
     
   </span>
@@ -375,10 +354,10 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -391,8 +370,7 @@
   <span class="md-ellipsis">
     
   
-    Niederlagen für die TSF Welzheim
-  
+  Niederlagen für die TSF Welzheim
 
     
   </span>
@@ -403,10 +381,10 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -419,8 +397,7 @@
   <span class="md-ellipsis">
     
   
-    Wichtige Punkte für die TSF Welzheim
-  
+  Wichtige Punkte für die TSF Welzheim
 
     
   </span>
@@ -431,10 +408,10 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -447,8 +424,7 @@
   <span class="md-ellipsis">
     
   
-    Wichtiger Erfolg für TSF Welzheim
-  
+  Wichtiger Erfolg für TSF Welzheim
 
     
   </span>
@@ -459,10 +435,10 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -475,8 +451,7 @@
   <span class="md-ellipsis">
     
   
-    Sieg und Niederlage für TSF Welzheim
-  
+  Sieg und Niederlage für TSF Welzheim
 
     
   </span>
@@ -487,10 +462,10 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -503,8 +478,7 @@
   <span class="md-ellipsis">
     
   
-    Unentschieden für TSF Welzheim
-  
+  Unentschieden für TSF Welzheim
 
     
   </span>
@@ -515,10 +489,10 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -531,8 +505,7 @@
   <span class="md-ellipsis">
     
   
-    Jugendarbeit trägt Früchte
-  
+  Jugendarbeit trägt Früchte
 
     
   </span>
@@ -543,10 +516,10 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -559,8 +532,7 @@
   <span class="md-ellipsis">
     
   
-    Sieg und Niederlage für TSF Welzheim
-  
+  Sieg und Niederlage für TSF Welzheim
 
     
   </span>
@@ -571,10 +543,10 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -587,8 +559,7 @@
   <span class="md-ellipsis">
     
   
-    Nachwuchsspieler überzeugen bei den Spraitbacher Jugendopen
-  
+  Nachwuchsspieler überzeugen bei den Spraitbacher Jugendopen
 
     
   </span>
@@ -599,10 +570,10 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -615,8 +586,7 @@
   <span class="md-ellipsis">
     
   
-    Unentschieden und Niederlage für TSF Welzheim
-  
+  Unentschieden und Niederlage für TSF Welzheim
 
     
   </span>
@@ -627,10 +597,10 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -643,8 +613,7 @@
   <span class="md-ellipsis">
     
   
-    Niederlagen für TSF Welzheim
-  
+  Niederlagen für TSF Welzheim
 
     
   </span>
@@ -655,10 +624,10 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -671,8 +640,7 @@
   <span class="md-ellipsis">
     
   
-    TSF Welzheim I bezwingt Gmünd
-  
+  TSF Welzheim I bezwingt Gmünd
 
     
   </span>
@@ -683,10 +651,10 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -699,8 +667,7 @@
   <span class="md-ellipsis">
     
   
-    Gemischte Gefühle bei TSF Welzheim
-  
+  Gemischte Gefühle bei TSF Welzheim
 
     
   </span>
@@ -711,10 +678,10 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -727,8 +694,7 @@
   <span class="md-ellipsis">
     
   
-    TSF Welzheim I entspannt, TSF II steigt ab
-  
+  TSF Welzheim I entspannt, TSF II steigt ab
 
     
   </span>
@@ -739,10 +705,10 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -755,8 +721,7 @@
   <span class="md-ellipsis">
     
   
-    Sieg und Unentschieden für TSF Welzheim
-  
+  Sieg und Unentschieden für TSF Welzheim
 
     
   </span>
@@ -767,10 +732,10 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -783,8 +748,7 @@
   <span class="md-ellipsis">
     
   
-    Niederlage gegen Königsbronn
-  
+  Niederlage gegen Königsbronn
 
     
   </span>
@@ -795,10 +759,10 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -811,8 +775,7 @@
   <span class="md-ellipsis">
     
   
-    Niederlagen für TSF Welzheim
-  
+  Niederlagen für TSF Welzheim
 
     
   </span>
@@ -823,10 +786,10 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -839,8 +802,7 @@
   <span class="md-ellipsis">
     
   
-    Sieg und Niederlage für TSF Welzheim
-  
+  Sieg und Niederlage für TSF Welzheim
 
     
   </span>
@@ -851,10 +813,10 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -867,8 +829,7 @@
   <span class="md-ellipsis">
     
   
-    Sieg und Niederlage für TSF Welzheim
-  
+  Sieg und Niederlage für TSF Welzheim
 
     
   </span>
@@ -879,10 +840,10 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -895,8 +856,7 @@
   <span class="md-ellipsis">
     
   
-    Gelungener Saisonstart Teil 2
-  
+  Gelungener Saisonstart Teil 2
 
     
   </span>
@@ -907,10 +867,10 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -923,8 +883,7 @@
   <span class="md-ellipsis">
     
   
-    Gelungener Saisonstart
-  
+  Gelungener Saisonstart
 
     
   </span>
@@ -935,10 +894,10 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -951,8 +910,7 @@
   <span class="md-ellipsis">
     
   
-    Klassenerhalt trotz Niederlagen
-  
+  Klassenerhalt trotz Niederlagen
 
     
   </span>
@@ -963,10 +921,10 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -979,8 +937,7 @@
   <span class="md-ellipsis">
     
   
-    Knappe Niederlage für die TSF Welzheim
-  
+  Knappe Niederlage für die TSF Welzheim
 
     
   </span>
@@ -991,10 +948,10 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -1007,8 +964,7 @@
   <span class="md-ellipsis">
     
   
-    Unentschieden für die TSF Welzheim
-  
+  Unentschieden für die TSF Welzheim
 
     
   </span>
@@ -1019,10 +975,10 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -1035,8 +991,7 @@
   <span class="md-ellipsis">
     
   
-    Welzheim I auf dem Weg zum Klassenerhalt
-  
+  Welzheim I auf dem Weg zum Klassenerhalt
 
     
   </span>
@@ -1047,10 +1002,10 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -1063,8 +1018,7 @@
   <span class="md-ellipsis">
     
   
-    Württembergisches Jugendpokalturnier
-  
+  Württembergisches Jugendpokalturnier
 
     
   </span>
@@ -1075,10 +1029,10 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -1091,8 +1045,7 @@
   <span class="md-ellipsis">
     
   
-    Knappe Niederlage TSF Welzheim I
-  
+  Knappe Niederlage TSF Welzheim I
 
     
   </span>
@@ -1103,10 +1056,10 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -1119,8 +1072,7 @@
   <span class="md-ellipsis">
     
   
-    TSF Welzheim mit Licht und Schatten
-  
+  TSF Welzheim mit Licht und Schatten
 
     
   </span>
@@ -1131,10 +1083,10 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -1147,8 +1099,7 @@
   <span class="md-ellipsis">
     
   
-    Auftakt Bezirksjugendliga
-  
+  Auftakt Bezirksjugendliga
 
     
   </span>
@@ -1159,10 +1110,10 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -1175,8 +1126,7 @@
   <span class="md-ellipsis">
     
   
-    Knappe Niederlage TSF Welzheim I
-  
+  Knappe Niederlage TSF Welzheim I
 
     
   </span>
@@ -1187,10 +1137,10 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -1203,8 +1153,7 @@
   <span class="md-ellipsis">
     
   
-    Klarer Sieg für TSF Welzheim II
-  
+  Klarer Sieg für TSF Welzheim II
 
     
   </span>
@@ -1215,10 +1164,10 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -1231,8 +1180,7 @@
   <span class="md-ellipsis">
     
   
-    Deutliche Niederlage für TSF Welzheim II
-  
+  Deutliche Niederlage für TSF Welzheim II
 
     
   </span>
@@ -1243,10 +1191,10 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -1259,8 +1207,7 @@
   <span class="md-ellipsis">
     
   
-    Enttäuschung für TSF Welzheim I
-  
+  Enttäuschung für TSF Welzheim I
 
     
   </span>
@@ -1271,10 +1218,10 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -1287,8 +1234,7 @@
   <span class="md-ellipsis">
     
   
-    Gelungener Saisonstart für TSF-Schachmannschaften
-  
+  Gelungener Saisonstart für TSF-Schachmannschaften
 
     
   </span>
@@ -1299,10 +1245,10 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -1315,8 +1261,7 @@
   <span class="md-ellipsis">
     
   
-    Niederlage und Aufstieg für TSF-Schachmannschaften
-  
+  Niederlage und Aufstieg für TSF-Schachmannschaften
 
     
   </span>
@@ -1327,10 +1272,10 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -1343,8 +1288,7 @@
   <span class="md-ellipsis">
     
   
-    Bericht zur DSOL 2023 4. Runde
-  
+  Bericht zur DSOL 2023 4. Runde
 
     
   </span>
@@ -1355,10 +1299,10 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -1371,8 +1315,7 @@
   <span class="md-ellipsis">
     
   
-    Bericht zur DSOL 2023 2. und 3. Runde
-  
+  Bericht zur DSOL 2023 2. und 3. Runde
 
     
   </span>
@@ -1383,10 +1326,10 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -1399,8 +1342,7 @@
   <span class="md-ellipsis">
     
   
-    Trotz Niederlage gewonnen
-  
+  Trotz Niederlage gewonnen
 
     
   </span>
@@ -1411,10 +1353,10 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -1427,8 +1369,7 @@
   <span class="md-ellipsis">
     
   
-    Bericht zur DSOL 2023 1. Runde
-  
+  Bericht zur DSOL 2023 1. Runde
 
     
   </span>
@@ -1439,10 +1380,10 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -1455,8 +1396,7 @@
   <span class="md-ellipsis">
     
   
-    Unentschieden und Niederlage für TSF-Schachmannschaften
-  
+  Unentschieden und Niederlage für TSF-Schachmannschaften
 
     
   </span>
@@ -1467,10 +1407,10 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -1483,8 +1423,7 @@
   <span class="md-ellipsis">
     
   
-    Schwäbischer Wald Schachtreff in Murrhardt
-  
+  Schwäbischer Wald Schachtreff in Murrhardt
 
     
   </span>
@@ -1495,10 +1434,10 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -1511,8 +1450,7 @@
   <span class="md-ellipsis">
     
   
-    Gelungener Start ins neue Jahr
-  
+  Gelungener Start ins neue Jahr
 
     
   </span>
@@ -1523,10 +1461,10 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -1539,8 +1477,7 @@
   <span class="md-ellipsis">
     
   
-    Niederlage für TSF Welzheim II
-  
+  Niederlage für TSF Welzheim II
 
     
   </span>
@@ -1551,10 +1488,10 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -1567,8 +1504,7 @@
   <span class="md-ellipsis">
     
   
-    Wichtiger Erfolg für TSF Welzheim
-  
+  Wichtiger Erfolg für TSF Welzheim
 
     
   </span>
@@ -1579,10 +1515,10 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -1595,8 +1531,7 @@
   <span class="md-ellipsis">
     
   
-    Sieg und Niederlage für TSF-Schachmannschaften
-  
+  Sieg und Niederlage für TSF-Schachmannschaften
 
     
   </span>
@@ -1607,10 +1542,10 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -1623,8 +1558,7 @@
   <span class="md-ellipsis">
     
   
-    Erfolge für TSF-Schachmannschaften
-  
+  Erfolge für TSF-Schachmannschaften
 
     
   </span>
@@ -1635,10 +1569,10 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -1651,8 +1585,7 @@
   <span class="md-ellipsis">
     
   
-    Unentschieden für TSF Welzheim
-  
+  Unentschieden für TSF Welzheim
 
     
   </span>
@@ -1663,10 +1596,10 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -1679,8 +1612,7 @@
   <span class="md-ellipsis">
     
   
-    Sieg und Niederlage für TSF Welzheim
-  
+  Sieg und Niederlage für TSF Welzheim
 
     
   </span>
@@ -1691,10 +1623,10 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -1707,8 +1639,7 @@
   <span class="md-ellipsis">
     
   
-    TSF Welzheim steigt ab
-  
+  TSF Welzheim steigt ab
 
     
   </span>
@@ -1719,10 +1650,10 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -1735,8 +1666,7 @@
   <span class="md-ellipsis">
     
   
-    TSF Welzheim unterliegt Spitzenreiter
-  
+  TSF Welzheim unterliegt Spitzenreiter
 
     
   </span>
@@ -1747,10 +1677,10 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -1763,8 +1693,7 @@
   <span class="md-ellipsis">
     
   
-    Bericht zur DSOL 7. und damit der letzten Runde
-  
+  Bericht zur DSOL 7. und damit der letzten Runde
 
     
   </span>
@@ -1775,10 +1704,10 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -1791,8 +1720,7 @@
   <span class="md-ellipsis">
     
   
-    Zum Saisonschluss siegt TSF Welzheim II
-  
+  Zum Saisonschluss siegt TSF Welzheim II
 
     
   </span>
@@ -1803,10 +1731,10 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -1819,8 +1747,7 @@
   <span class="md-ellipsis">
     
   
-    Bericht zur DSOL 6. Runde
-  
+  Bericht zur DSOL 6. Runde
 
     
   </span>
@@ -1831,10 +1758,10 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -1847,8 +1774,7 @@
   <span class="md-ellipsis">
     
   
-    Aufsteiger TSF Welzheim knapp geschlagen
-  
+  Aufsteiger TSF Welzheim knapp geschlagen
 
     
   </span>
@@ -1859,10 +1785,10 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -1875,8 +1801,7 @@
   <span class="md-ellipsis">
     
   
-    Bericht zur DSOL 5. Runde
-  
+  Bericht zur DSOL 5. Runde
 
     
   </span>
@@ -1887,10 +1812,10 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -1903,8 +1828,7 @@
   <span class="md-ellipsis">
     
   
-    Bericht zur DSOL 4. Runde
-  
+  Bericht zur DSOL 4. Runde
 
     
   </span>
@@ -1915,10 +1839,10 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -1931,8 +1855,7 @@
   <span class="md-ellipsis">
     
   
-    Bericht zur A-Klasse 3. Runde
-  
+  Bericht zur A-Klasse 3. Runde
 
     
   </span>
@@ -1943,10 +1866,10 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -1959,8 +1882,7 @@
   <span class="md-ellipsis">
     
   
-    Niederlage für Aufsteiger Welzheim
-  
+  Niederlage für Aufsteiger Welzheim
 
     
   </span>
@@ -1971,10 +1893,10 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -1987,8 +1909,7 @@
   <span class="md-ellipsis">
     
   
-    Bericht zur DSOL 3. Runde
-  
+  Bericht zur DSOL 3. Runde
 
     
   </span>
@@ -1999,10 +1920,10 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -2015,8 +1936,7 @@
   <span class="md-ellipsis">
     
   
-    Bericht zur DSOL 1. Und 2. Runde
-  
+  Bericht zur DSOL 1. Und 2. Runde
 
     
   </span>
@@ -2027,10 +1947,10 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -2043,8 +1963,7 @@
   <span class="md-ellipsis">
     
   
-    Niederlage für Aufsteiger Welzheim
-  
+  Niederlage für Aufsteiger Welzheim
 
     
   </span>
@@ -2055,10 +1974,10 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -2071,8 +1990,7 @@
   <span class="md-ellipsis">
     
   
-    Erneute Niederlage für TSF Welzheim II
-  
+  Erneute Niederlage für TSF Welzheim II
 
     
   </span>
@@ -2083,10 +2001,10 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -2099,8 +2017,7 @@
   <span class="md-ellipsis">
     
   
-    Niederlage für TSF Welzheim II
-  
+  Niederlage für TSF Welzheim II
 
     
   </span>
@@ -2111,10 +2028,10 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -2127,8 +2044,7 @@
   <span class="md-ellipsis">
     
   
-    Niederlage für Aufsteiger Welzheim
-  
+  Niederlage für Aufsteiger Welzheim
 
     
   </span>
@@ -2139,10 +2055,10 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -2155,8 +2071,7 @@
   <span class="md-ellipsis">
     
   
-    DSOL 6. Runde Welzheim - SF Illingen 1:3
-  
+  DSOL 6. Runde Welzheim - SF Illingen 1:3
 
     
   </span>
@@ -2167,10 +2082,10 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -2183,8 +2098,7 @@
   <span class="md-ellipsis">
     
   
-    DSOL 4. Runde Welzheim SF Achim 2:2
-  
+  DSOL 4. Runde Welzheim SF Achim 2:2
 
     
   </span>
@@ -2195,10 +2109,10 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -2211,8 +2125,7 @@
   <span class="md-ellipsis">
     
   
-    ​​​​​​​Welzheim verliert in der 3. Runde mit 3 - 1 gegen den SC Aurich
-  
+  ​​​​​​​Welzheim verliert in der 3. Runde mit 3 - 1 gegen den SC Aurich
 
     
   </span>
@@ -2223,10 +2136,10 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -2239,8 +2152,7 @@
   <span class="md-ellipsis">
     
   
-    Welzheim verliert in der 2. Runde mit 1 - 3 gegen den SC Fulda II
-  
+  Welzheim verliert in der 2. Runde mit 1 - 3 gegen den SC Fulda II
 
     
   </span>
@@ -2251,10 +2163,10 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -2267,8 +2179,7 @@
   <span class="md-ellipsis">
     
   
-    Welzheim gewinnt das Auftaktspiel bei der DSOL glücklich mit 2,5 - 1,5 gegen den SC Erbendorf
-  
+  Welzheim gewinnt das Auftaktspiel bei der DSOL glücklich mit 2,5 - 1,5 gegen den SC Erbendorf
 
     
   </span>
@@ -2279,10 +2190,10 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -2295,8 +2206,7 @@
   <span class="md-ellipsis">
     
   
-    Welzheim spielt die 2. Saison der Deutschen Schach Online Liga
-  
+  Welzheim spielt die 2. Saison der Deutschen Schach Online Liga
 
     
   </span>
@@ -2307,10 +2217,10 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -2323,8 +2233,7 @@
   <span class="md-ellipsis">
     
   
-    Corona-Shutdown - Schachbetrieb ruht bis auf weiteres
-  
+  Corona-Shutdown - Schachbetrieb ruht bis auf weiteres
 
     
   </span>
@@ -2335,10 +2244,10 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -2351,8 +2260,7 @@
   <span class="md-ellipsis">
     
   
-    Trauer um Hans Stiefelreiter
-  
+  Trauer um Hans Stiefelreiter
 
     
   </span>
@@ -2363,10 +2271,10 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -2379,8 +2287,7 @@
   <span class="md-ellipsis">
     
   
-    Der Spielbetrieb der Schachabteilung ruht seit Corona
-  
+  Der Spielbetrieb der Schachabteilung ruht seit Corona
 
     
   </span>
@@ -2391,10 +2298,10 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -2407,8 +2314,7 @@
   <span class="md-ellipsis">
     
   
-    Arseni Baskov 11. bei der Württembergischen Einzelmeisterschaft U8 in Stuttgart
-  
+  Arseni Baskov 11. bei der Württembergischen Einzelmeisterschaft U8 in Stuttgart
 
     
   </span>
@@ -2419,10 +2325,10 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -2435,8 +2341,7 @@
   <span class="md-ellipsis">
     
   
-    Welzheim auf Aufstiegskurs
-  
+  Welzheim auf Aufstiegskurs
 
     
   </span>
@@ -2447,10 +2352,10 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -2463,8 +2368,7 @@
   <span class="md-ellipsis">
     
   
-    TSF-„Schachzicke“ und TSF-„-Figurenräuber sind jetzt Tabellenführer
-  
+  TSF-„Schachzicke“ und TSF-„-Figurenräuber sind jetzt Tabellenführer
 
     
   </span>
@@ -2475,10 +2379,10 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -2491,8 +2395,7 @@
   <span class="md-ellipsis">
     
   
-    Harterkämpfter 3.Platz beim Schulschach in Rommelshausen
-  
+  Harterkämpfter 3.Platz beim Schulschach in Rommelshausen
 
     
   </span>
@@ -2503,10 +2406,10 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -2519,8 +2422,7 @@
   <span class="md-ellipsis">
     
   
-    Guter 9. Platz im Grundschulturnier
-  
+  Guter 9. Platz im Grundschulturnier
 
     
   </span>
@@ -2531,10 +2433,10 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -2547,8 +2449,7 @@
   <span class="md-ellipsis">
     
   
-    Nachlese zum Spiel Welzheim 3 gegen Spraitbach 4
-  
+  Nachlese zum Spiel Welzheim 3 gegen Spraitbach 4
 
     
   </span>
@@ -2559,10 +2460,10 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -2575,8 +2476,7 @@
   <span class="md-ellipsis">
     
   
-    Welzheimer qualifizieren sich für Bezirksjugendeinzelmeisterschaft (BJEM)
-  
+  Welzheimer qualifizieren sich für Bezirksjugendeinzelmeisterschaft (BJEM)
 
     
   </span>
@@ -2587,10 +2487,10 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -2603,8 +2503,7 @@
   <span class="md-ellipsis">
     
   
-    Pokale, Spaß, Erfahrung und neue DWZ-Mitglieder!
-  
+  Pokale, Spaß, Erfahrung und neue DWZ-Mitglieder!
 
     
   </span>
@@ -2615,10 +2514,10 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -2631,8 +2530,7 @@
   <span class="md-ellipsis">
     
   
-    Gelungener Jugendpokalstart
-  
+  Gelungener Jugendpokalstart
 
     
   </span>
@@ -2643,10 +2541,10 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -2659,8 +2557,7 @@
   <span class="md-ellipsis">
     
   
-    Nachlese zum Spiel SV Bettringen 2 – Welzheim 3
-  
+  Nachlese zum Spiel SV Bettringen 2 – Welzheim 3
 
     
   </span>
@@ -2671,10 +2568,10 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -2687,8 +2584,7 @@
   <span class="md-ellipsis">
     
   
-    TSF Welzheim I schlägt Waldstetten
-  
+  TSF Welzheim I schlägt Waldstetten
 
     
   </span>
@@ -2699,10 +2595,10 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -2715,8 +2611,7 @@
   <span class="md-ellipsis">
     
   
-    Kurzweil in den Sommerferien
-  
+  Kurzweil in den Sommerferien
 
     
   </span>
@@ -2727,10 +2622,10 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -2743,8 +2638,7 @@
   <span class="md-ellipsis">
     
   
-    Schlägertruppe unterwegs!
-  
+  Schlägertruppe unterwegs!
 
     
   </span>
@@ -2755,10 +2649,10 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -2771,8 +2665,7 @@
   <span class="md-ellipsis">
     
   
-    Erfolgreiche Figurenräuber und Schachzicken
-  
+  Erfolgreiche Figurenräuber und Schachzicken
 
     
   </span>
@@ -2783,10 +2676,10 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -2799,8 +2692,7 @@
   <span class="md-ellipsis">
     
   
-    Gelungener Großkampftag der Schachspieler
-  
+  Gelungener Großkampftag der Schachspieler
 
     
   </span>
@@ -2811,10 +2703,10 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -2827,8 +2719,7 @@
   <span class="md-ellipsis">
     
   
-    Spende für Freilandschach am Welzheimer Feuersee
-  
+  Spende für Freilandschach am Welzheimer Feuersee
 
     
   </span>
@@ -2839,10 +2730,10 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -2855,8 +2746,7 @@
   <span class="md-ellipsis">
     
   
-    Welzheim und Bopfingen trennen sich unentschieden
-  
+  Welzheim und Bopfingen trennen sich unentschieden
 
     
   </span>
@@ -2867,10 +2757,10 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -2883,8 +2773,7 @@
   <span class="md-ellipsis">
     
   
-    „TSF-Figurenräuber“ auf Platz 3 Welzheim II droht der Abstieg
-  
+  „TSF-Figurenräuber“ auf Platz 3 Welzheim II droht der Abstieg
 
     
   </span>
@@ -2895,10 +2784,10 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -2911,8 +2800,7 @@
   <span class="md-ellipsis">
     
   
-    Tag der offenen Tür in der Hofgartengrundschule
-  
+  Tag der offenen Tür in der Hofgartengrundschule
 
     
   </span>
@@ -2923,10 +2811,10 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -2939,8 +2827,7 @@
   <span class="md-ellipsis">
     
   
-    Schulschachturnier in Magstadt
-  
+  Schulschachturnier in Magstadt
 
     
   </span>
@@ -2951,10 +2838,10 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -2967,8 +2854,7 @@
   <span class="md-ellipsis">
     
   
-    10 + 2
-  
+  10 + 2
 
     
   </span>
@@ -2979,10 +2865,10 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -2995,8 +2881,7 @@
   <span class="md-ellipsis">
     
   
-    Bezirksliga Ostalb: Erneutes Unentschieden für Welzheim
-  
+  Bezirksliga Ostalb: Erneutes Unentschieden für Welzheim
 
     
   </span>
@@ -3007,10 +2892,10 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -3023,8 +2908,7 @@
   <span class="md-ellipsis">
     
   
-    Erneute Niederlage für TSF Welzheim II
-  
+  Erneute Niederlage für TSF Welzheim II
 
     
   </span>
@@ -3035,10 +2919,10 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -3051,8 +2935,7 @@
   <span class="md-ellipsis">
     
   
-    Welzheim 3 nun Tabellenzweiter
-  
+  Welzheim 3 nun Tabellenzweiter
 
     
   </span>
@@ -3063,10 +2946,10 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -3079,8 +2962,7 @@
   <span class="md-ellipsis">
     
   
-    TSF Welzheim I verpasst Sieg
-  
+  TSF Welzheim I verpasst Sieg
 
     
   </span>
@@ -3091,10 +2973,10 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -3107,8 +2989,7 @@
   <span class="md-ellipsis">
     
   
-    Begeisterung beim Schulschach-Turnier
-  
+  Begeisterung beim Schulschach-Turnier
 
     
   </span>
@@ -3119,10 +3000,10 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -3135,8 +3016,7 @@
   <span class="md-ellipsis">
     
   
-    Turnier-Wochenende und „Chessy“ beim Stadtfest
-  
+  Turnier-Wochenende und „Chessy“ beim Stadtfest
 
     
   </span>
@@ -3147,10 +3027,10 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -3163,8 +3043,7 @@
   <span class="md-ellipsis">
     
   
-    Erstes Familien- und Freunde-Schachturnier in der Bürgfeld-Gemeinschaftsschule
-  
+  Erstes Familien- und Freunde-Schachturnier in der Bürgfeld-Gemeinschaftsschule
 
     
   </span>
@@ -3175,10 +3054,10 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -3191,8 +3070,7 @@
   <span class="md-ellipsis">
     
   
-    Kreisjugendmeisterschaften 2024
-  
+  Kreisjugendmeisterschaften 2024
 
     
   </span>
@@ -3203,10 +3081,10 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -3219,8 +3097,7 @@
   <span class="md-ellipsis">
     
   
-    Sommerlicher Schach-Großkampftag
-  
+  Sommerlicher Schach-Großkampftag
 
     
   </span>
@@ -3231,10 +3108,10 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -3247,8 +3124,7 @@
   <span class="md-ellipsis">
     
   
-    Rekordbeteiligung an Turnierserie
-  
+  Rekordbeteiligung an Turnierserie
 
     
   </span>
@@ -3259,10 +3135,10 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -3275,8 +3151,7 @@
   <span class="md-ellipsis">
     
   
-    Premiere geglückt: Erstes Familien- und Freundeschachturnier am Schulcampus
-  
+  Premiere geglückt: Erstes Familien- und Freundeschachturnier am Schulcampus
 
     
   </span>
@@ -3287,10 +3162,10 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -3303,8 +3178,7 @@
   <span class="md-ellipsis">
     
   
-    Landesfinale - Schulschach
-  
+  Landesfinale - Schulschach
 
     
   </span>
@@ -3315,10 +3189,10 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -3331,8 +3205,7 @@
   <span class="md-ellipsis">
     
   
-    Zweites Schulschachturnier am Campus verzeichnet starken Zulauf
-  
+  Zweites Schulschachturnier am Campus verzeichnet starken Zulauf
 
     
   </span>
@@ -3343,10 +3216,10 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -3359,8 +3232,7 @@
   <span class="md-ellipsis">
     
   
-    Fast einhundert Schachspieler aktiv in Welzheim
-  
+  Fast einhundert Schachspieler aktiv in Welzheim
 
     
   </span>
@@ -3371,10 +3243,10 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -3387,8 +3259,7 @@
   <span class="md-ellipsis">
     
   
-    Sieg und Niederlage für die TSF Welzheim
-  
+  Sieg und Niederlage für die TSF Welzheim
 
     
   </span>
@@ -3399,10 +3270,10 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -3415,8 +3286,7 @@
   <span class="md-ellipsis">
     
   
-    Melde Dich an zum Familien- und Freundeturnier
-  
+  Melde Dich an zum Familien- und Freundeturnier
 
     
   </span>
@@ -3427,10 +3297,10 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -3443,8 +3313,7 @@
   <span class="md-ellipsis">
     
   
-    Mach mit bei der Stadtmeisterschaft!
-  
+  Mach mit bei der Stadtmeisterschaft!
 
     
   </span>
@@ -3455,10 +3324,10 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -3471,8 +3340,7 @@
   <span class="md-ellipsis">
     
   
-    Welzheim 1 und SG Spraitbach/ Welzheim 7 holen Punkte in Bezirksliga und A-Klasse
-  
+  Welzheim 1 und SG Spraitbach/ Welzheim 7 holen Punkte in Bezirksliga und A-Klasse
 
     
   </span>
@@ -3483,10 +3351,10 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -3499,8 +3367,7 @@
   <span class="md-ellipsis">
     
   
-    Welzheim 1 und SG Spraitbach/ Welzheim 7 holen Punkte in Bezirksliga und A-Klasse
-  
+  Welzheim 1 und SG Spraitbach/ Welzheim 7 holen Punkte in Bezirksliga und A-Klasse
 
     
   </span>
@@ -3511,10 +3378,11 @@
     </li>
   
 
+                
               
-            
-          </ul>
-        </nav>
+            </ul>
+          </nav>
+        
       
     </li>
   
@@ -3545,8 +3413,7 @@
   <span class="md-ellipsis">
     
   
-    🌱 Kinder & Jugendliche
-  
+  🌱 Kinder & Jugendliche
 
     
   </span>
@@ -3556,19 +3423,19 @@
             <span class="md-nav__icon md-icon"></span>
           </label>
         
-        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_3_label" aria-expanded="false">
-          <label class="md-nav__title" for="__nav_3">
-            <span class="md-nav__icon md-icon"></span>
-            
+        
+          <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_3_label" aria-expanded="false">
+            <label class="md-nav__title" for="__nav_3">
+              <span class="md-nav__icon md-icon"></span>
+              
   
-    🌱 Kinder & Jugendliche
-  
+  🌱 Kinder & Jugendliche
 
-          </label>
-          <ul class="md-nav__list" data-md-scrollfix>
-            
+            </label>
+            <ul class="md-nav__list" data-md-scrollfix>
               
                 
+                  
   
   
   
@@ -3581,8 +3448,7 @@
   <span class="md-ellipsis">
     
   
-    Übersicht
-  
+  Übersicht
 
     
   </span>
@@ -3593,10 +3459,10 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -3609,8 +3475,7 @@
   <span class="md-ellipsis">
     
   
-    Schach an den Schulen in Welzheim
-  
+  Schach an den Schulen in Welzheim
 
     
   </span>
@@ -3621,10 +3486,10 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -3637,8 +3502,7 @@
   <span class="md-ellipsis">
     
   
-    Termine Jugendschach
-  
+  Termine Jugendschach
 
     
   </span>
@@ -3649,10 +3513,10 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -3665,8 +3529,7 @@
   <span class="md-ellipsis">
     
   
-    Verein
-  
+  Verein
 
     
   </span>
@@ -3677,10 +3540,11 @@
     </li>
   
 
+                
               
-            
-          </ul>
-        </nav>
+            </ul>
+          </nav>
+        
       
     </li>
   
@@ -3711,8 +3575,7 @@
   <span class="md-ellipsis">
     
   
-    🗓️ Termine & Saison-Highlights
-  
+  🗓️ Termine & Saison-Highlights
 
     
   </span>
@@ -3722,19 +3585,19 @@
             <span class="md-nav__icon md-icon"></span>
           </label>
         
-        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_4_label" aria-expanded="false">
-          <label class="md-nav__title" for="__nav_4">
-            <span class="md-nav__icon md-icon"></span>
-            
+        
+          <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_4_label" aria-expanded="false">
+            <label class="md-nav__title" for="__nav_4">
+              <span class="md-nav__icon md-icon"></span>
+              
   
-    🗓️ Termine & Saison-Highlights
-  
+  🗓️ Termine & Saison-Highlights
 
-          </label>
-          <ul class="md-nav__list" data-md-scrollfix>
-            
+            </label>
+            <ul class="md-nav__list" data-md-scrollfix>
               
                 
+                  
   
   
   
@@ -3747,8 +3610,7 @@
   <span class="md-ellipsis">
     
   
-    Übersicht
-  
+  Übersicht
 
     
   </span>
@@ -3759,10 +3621,11 @@
     </li>
   
 
+                
               
-            
-          </ul>
-        </nav>
+            </ul>
+          </nav>
+        
       
     </li>
   
@@ -3793,8 +3656,7 @@
   <span class="md-ellipsis">
     
   
-    ♟️ Schachabteilung der TSF Welzheim
-  
+  ♟️ Schachabteilung der TSF Welzheim
 
     
   </span>
@@ -3804,19 +3666,19 @@
             <span class="md-nav__icon md-icon"></span>
           </label>
         
-        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_5_label" aria-expanded="false">
-          <label class="md-nav__title" for="__nav_5">
-            <span class="md-nav__icon md-icon"></span>
-            
+        
+          <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_5_label" aria-expanded="false">
+            <label class="md-nav__title" for="__nav_5">
+              <span class="md-nav__icon md-icon"></span>
+              
   
-    ♟️ Schachabteilung der TSF Welzheim
-  
+  ♟️ Schachabteilung der TSF Welzheim
 
-          </label>
-          <ul class="md-nav__list" data-md-scrollfix>
-            
+            </label>
+            <ul class="md-nav__list" data-md-scrollfix>
               
                 
+                  
   
   
   
@@ -3829,8 +3691,7 @@
   <span class="md-ellipsis">
     
   
-    Übersicht
-  
+  Übersicht
 
     
   </span>
@@ -3841,10 +3702,10 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -3868,8 +3729,7 @@
   <span class="md-ellipsis">
     
   
-    Schach für alle
-  
+  Schach für alle
 
     
   </span>
@@ -3879,19 +3739,19 @@
             <span class="md-nav__icon md-icon"></span>
           </label>
         
-        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_5_2_label" aria-expanded="false">
-          <label class="md-nav__title" for="__nav_5_2">
-            <span class="md-nav__icon md-icon"></span>
-            
+        
+          <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_5_2_label" aria-expanded="false">
+            <label class="md-nav__title" for="__nav_5_2">
+              <span class="md-nav__icon md-icon"></span>
+              
   
-    Schach für alle
-  
+  Schach für alle
 
-          </label>
-          <ul class="md-nav__list" data-md-scrollfix>
-            
+            </label>
+            <ul class="md-nav__list" data-md-scrollfix>
               
                 
+                  
   
   
   
@@ -3904,8 +3764,7 @@
   <span class="md-ellipsis">
     
   
-    Übersicht
-  
+  Übersicht
 
     
   </span>
@@ -3916,18 +3775,19 @@
     </li>
   
 
+                
               
-            
-          </ul>
-        </nav>
+            </ul>
+          </nav>
+        
       
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -3951,8 +3811,7 @@
   <span class="md-ellipsis">
     
   
-    Vereins-Highlights & Historie
-  
+  Vereins-Highlights & Historie
 
     
   </span>
@@ -3962,19 +3821,19 @@
             <span class="md-nav__icon md-icon"></span>
           </label>
         
-        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_5_3_label" aria-expanded="false">
-          <label class="md-nav__title" for="__nav_5_3">
-            <span class="md-nav__icon md-icon"></span>
-            
+        
+          <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_5_3_label" aria-expanded="false">
+            <label class="md-nav__title" for="__nav_5_3">
+              <span class="md-nav__icon md-icon"></span>
+              
   
-    Vereins-Highlights & Historie
-  
+  Vereins-Highlights & Historie
 
-          </label>
-          <ul class="md-nav__list" data-md-scrollfix>
-            
+            </label>
+            <ul class="md-nav__list" data-md-scrollfix>
               
                 
+                  
   
   
   
@@ -3987,8 +3846,7 @@
   <span class="md-ellipsis">
     
   
-    Übersicht
-  
+  Übersicht
 
     
   </span>
@@ -3999,18 +3857,19 @@
     </li>
   
 
+                
               
-            
-          </ul>
-        </nav>
+            </ul>
+          </nav>
+        
       
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -4034,8 +3893,7 @@
   <span class="md-ellipsis">
     
   
-    Schachjugend der TSF Welzheim
-  
+  Schachjugend der TSF Welzheim
 
     
   </span>
@@ -4045,19 +3903,19 @@
             <span class="md-nav__icon md-icon"></span>
           </label>
         
-        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_5_4_label" aria-expanded="false">
-          <label class="md-nav__title" for="__nav_5_4">
-            <span class="md-nav__icon md-icon"></span>
-            
+        
+          <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_5_4_label" aria-expanded="false">
+            <label class="md-nav__title" for="__nav_5_4">
+              <span class="md-nav__icon md-icon"></span>
+              
   
-    Schachjugend der TSF Welzheim
-  
+  Schachjugend der TSF Welzheim
 
-          </label>
-          <ul class="md-nav__list" data-md-scrollfix>
-            
+            </label>
+            <ul class="md-nav__list" data-md-scrollfix>
               
                 
+                  
   
   
   
@@ -4070,8 +3928,7 @@
   <span class="md-ellipsis">
     
   
-    Übersicht
-  
+  Übersicht
 
     
   </span>
@@ -4082,18 +3939,19 @@
     </li>
   
 
+                
               
-            
-          </ul>
-        </nav>
+            </ul>
+          </nav>
+        
       
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -4117,8 +3975,7 @@
   <span class="md-ellipsis">
     
   
-    Welzheimer Schach Mannschaften
-  
+  Welzheimer Schach Mannschaften
 
     
   </span>
@@ -4128,19 +3985,19 @@
             <span class="md-nav__icon md-icon"></span>
           </label>
         
-        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_5_5_label" aria-expanded="false">
-          <label class="md-nav__title" for="__nav_5_5">
-            <span class="md-nav__icon md-icon"></span>
-            
+        
+          <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_5_5_label" aria-expanded="false">
+            <label class="md-nav__title" for="__nav_5_5">
+              <span class="md-nav__icon md-icon"></span>
+              
   
-    Welzheimer Schach Mannschaften
-  
+  Welzheimer Schach Mannschaften
 
-          </label>
-          <ul class="md-nav__list" data-md-scrollfix>
-            
+            </label>
+            <ul class="md-nav__list" data-md-scrollfix>
               
                 
+                  
   
   
   
@@ -4153,8 +4010,7 @@
   <span class="md-ellipsis">
     
   
-    Übersicht
-  
+  Übersicht
 
     
   </span>
@@ -4165,18 +4021,19 @@
     </li>
   
 
+                
               
-            
-          </ul>
-        </nav>
+            </ul>
+          </nav>
+        
       
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -4200,8 +4057,7 @@
   <span class="md-ellipsis">
     
   
-    Spiellokal
-  
+  Spiellokal
 
     
   </span>
@@ -4211,19 +4067,19 @@
             <span class="md-nav__icon md-icon"></span>
           </label>
         
-        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_5_6_label" aria-expanded="false">
-          <label class="md-nav__title" for="__nav_5_6">
-            <span class="md-nav__icon md-icon"></span>
-            
+        
+          <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_5_6_label" aria-expanded="false">
+            <label class="md-nav__title" for="__nav_5_6">
+              <span class="md-nav__icon md-icon"></span>
+              
   
-    Spiellokal
-  
+  Spiellokal
 
-          </label>
-          <ul class="md-nav__list" data-md-scrollfix>
-            
+            </label>
+            <ul class="md-nav__list" data-md-scrollfix>
               
                 
+                  
   
   
   
@@ -4236,8 +4092,7 @@
   <span class="md-ellipsis">
     
   
-    Übersicht
-  
+  Übersicht
 
     
   </span>
@@ -4248,18 +4103,19 @@
     </li>
   
 
+                
               
-            
-          </ul>
-        </nav>
+            </ul>
+          </nav>
+        
       
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -4283,8 +4139,7 @@
   <span class="md-ellipsis">
     
   
-    Termine
-  
+  Termine
 
     
   </span>
@@ -4294,19 +4149,19 @@
             <span class="md-nav__icon md-icon"></span>
           </label>
         
-        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_5_7_label" aria-expanded="false">
-          <label class="md-nav__title" for="__nav_5_7">
-            <span class="md-nav__icon md-icon"></span>
-            
+        
+          <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_5_7_label" aria-expanded="false">
+            <label class="md-nav__title" for="__nav_5_7">
+              <span class="md-nav__icon md-icon"></span>
+              
   
-    Termine
-  
+  Termine
 
-          </label>
-          <ul class="md-nav__list" data-md-scrollfix>
-            
+            </label>
+            <ul class="md-nav__list" data-md-scrollfix>
               
                 
+                  
   
   
   
@@ -4319,8 +4174,7 @@
   <span class="md-ellipsis">
     
   
-    Übersicht
-  
+  Übersicht
 
     
   </span>
@@ -4331,10 +4185,10 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -4347,8 +4201,7 @@
   <span class="md-ellipsis">
     
   
-    Matrix-Ansicht
-  
+  Matrix-Ansicht
 
     
   </span>
@@ -4359,10 +4212,10 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -4375,8 +4228,7 @@
   <span class="md-ellipsis">
     
   
-    TSF Welzheim I (Bezirksliga)
-  
+  TSF Welzheim I (Bezirksliga)
 
     
   </span>
@@ -4387,10 +4239,10 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -4403,8 +4255,7 @@
   <span class="md-ellipsis">
     
   
-    Spraitbach/TSF Welzheim 2
-  
+  Spraitbach/TSF Welzheim 2
 
     
   </span>
@@ -4415,10 +4266,10 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -4431,8 +4282,7 @@
   <span class="md-ellipsis">
     
   
-    Blitz
-  
+  Blitz
 
     
   </span>
@@ -4443,10 +4293,10 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -4459,8 +4309,7 @@
   <span class="md-ellipsis">
     
   
-    Schnell
-  
+  Schnell
 
     
   </span>
@@ -4471,10 +4320,10 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -4487,8 +4336,7 @@
   <span class="md-ellipsis">
     
   
-    Stadtmeisterschaft
-  
+  Stadtmeisterschaft
 
     
   </span>
@@ -4499,10 +4347,10 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -4515,8 +4363,7 @@
   <span class="md-ellipsis">
     
   
-    Jugendschach
-  
+  Jugendschach
 
     
   </span>
@@ -4527,10 +4374,10 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -4543,8 +4390,7 @@
   <span class="md-ellipsis">
     
   
-    Turniere Aktive
-  
+  Turniere Aktive
 
     
   </span>
@@ -4555,10 +4401,10 @@
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -4571,8 +4417,7 @@
   <span class="md-ellipsis">
     
   
-    Ferien & Feiertage
-  
+  Ferien & Feiertage
 
     
   </span>
@@ -4583,18 +4428,19 @@
     </li>
   
 
+                
               
-            
-          </ul>
-        </nav>
+            </ul>
+          </nav>
+        
       
     </li>
   
 
-              
-            
+                
               
                 
+                  
   
   
   
@@ -4618,8 +4464,7 @@
   <span class="md-ellipsis">
     
   
-    Turniere im Verein
-  
+  Turniere im Verein
 
     
   </span>
@@ -4629,19 +4474,19 @@
             <span class="md-nav__icon md-icon"></span>
           </label>
         
-        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_5_8_label" aria-expanded="false">
-          <label class="md-nav__title" for="__nav_5_8">
-            <span class="md-nav__icon md-icon"></span>
-            
+        
+          <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_5_8_label" aria-expanded="false">
+            <label class="md-nav__title" for="__nav_5_8">
+              <span class="md-nav__icon md-icon"></span>
+              
   
-    Turniere im Verein
-  
+  Turniere im Verein
 
-          </label>
-          <ul class="md-nav__list" data-md-scrollfix>
-            
+            </label>
+            <ul class="md-nav__list" data-md-scrollfix>
               
                 
+                  
   
   
   
@@ -4654,8 +4499,7 @@
   <span class="md-ellipsis">
     
   
-    Übersicht
-  
+  Übersicht
 
     
   </span>
@@ -4666,18 +4510,20 @@
     </li>
   
 
+                
               
-            
-          </ul>
-        </nav>
+            </ul>
+          </nav>
+        
       
     </li>
   
 
+                
               
-            
-          </ul>
-        </nav>
+            </ul>
+          </nav>
+        
       
     </li>
   
@@ -4693,8 +4539,22 @@
               
               <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
                 <div class="md-sidebar__scrollwrap">
+                  
+                    
+                    
+                    
+                      
+                    
+                    
+                      <input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+                      <div class="md-sidebar-button__wrapper">
+                        <label class="md-sidebar-button" for="__toc"></label>
+                      </div>
+                    
+                  
                   <div class="md-sidebar__inner">
                     
+
 
 <nav class="md-nav md-nav--secondary" aria-label="Inhaltsverzeichnis">
   
@@ -4712,9 +4572,9 @@
         <li class="md-nav__item">
   <a href="#angaben-gema-5-digitale-dienste-gesetz-ddg" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         Angaben gemäß § 5 Digitale-Dienste-Gesetz (DDG)
-      
+      </span>
     </span>
   </a>
   
@@ -4723,9 +4583,9 @@
         <li class="md-nav__item">
   <a href="#uber-diese-website" class="md-nav__link">
     <span class="md-ellipsis">
-      
+      <span class="md-typeset">
         Über diese Website
-      
+      </span>
     </span>
   </a>
   
@@ -4743,9 +4603,9 @@
             <div class="md-content" data-md-component="content">
               
               <article class="md-content__inner md-typeset">
+                <a id="__skip" tabindex="-1"></a>
                 
                   
-
 
 
 <!-- HOME_BUTTON -->
@@ -4799,6 +4659,8 @@ Deutschland</p>
 
 
 
+
+
                 
               </article>
             </div>
@@ -4823,7 +4685,7 @@ Deutschland</p>
 </footer>
       
     </div>
-    <div class="md-dialog" data-md-component="dialog">
+    <div class="md-dialog" data-md-component="dialog" role="status" aria-atomic="true">
       <div class="md-dialog__inner md-typeset"></div>
     </div>
     
@@ -4831,10 +4693,15 @@ Deutschland</p>
     
       
       
-      <script id="__config" type="application/json">{"annotate": null, "base": "..", "features": ["navigation.instant"], "search": "../assets/javascripts/workers/search.a7633da7.min.js", "tags": null, "translations": {"clipboard.copied": "In Zwischenablage kopiert", "clipboard.copy": "In Zwischenablage kopieren", "search.result.more.one": "1 weiteres Suchergebnis auf dieser Seite", "search.result.more.other": "# weitere Suchergebnisse auf dieser Seite", "search.result.none": "Keine Suchergebnisse", "search.result.one": "1 Suchergebnis", "search.result.other": "# Suchergebnisse", "search.result.placeholder": "Suchbegriff eingeben", "search.result.term.missing": "Es fehlt", "select.version": "Version ausw\u00e4hlen"}, "version": null}</script>
+      
+      
+        
+        
+      <script id="__config" type="application/json">{"annotate":null,"base":"..","features":["navigation.instant"],"redirect":null,"search":"../assets/javascripts/workers/search.719e0d91.min.js","tags":null,"translations":{"clipboard.copied":"In Zwischenablage kopiert","clipboard.copy":"In Zwischenablage kopieren","clipboard.error":"Could not copy to clipboard","search.result.more.one":"1 weiteres Suchergebnis auf dieser Seite","search.result.more.other":"# weitere Suchergebnisse auf dieser Seite","search.result.none":"Keine Suchergebnisse","search.result.one":"1 Suchergebnis","search.result.other":"# Suchergebnisse","search.result.placeholder":"Suchbegriff eingeben","search.result.term.missing":"Es fehlt","select.version":"Version auswählen"},"version":null}</script>
     
     
-      <script src="../assets/javascripts/bundle.a5f9d56c.min.js"></script>
+      <script src="../assets/javascripts/bundle.ef37db6d.min.js"></script>
+      
       
     
   </body>
