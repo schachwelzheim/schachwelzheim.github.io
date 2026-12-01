@@ -4,25 +4,8 @@ Hier findest du alle kommenden Turniere, Spieltage und Termine rund um Schach in
 
 ## Nächste Termine
 
-<div class="grid cards" markdown>
-
--   __🏆 November 26 bis Juli 27__
-
-    **Stadtmeisterschaft Welzheim**
-
-    Spannende Runden über die gesamte Saison hinweg.
-    
-    [Zum Beitrag](../aktuelles/2026-10-07/)
-
--   __♟️💞 07.11.2026__
-
-    **2. Familien- und Freundeturnier**
-
-    Gemeinsam Schach spielen in der Eugen-Hohly-Halle.
-    
-    [Zum Beitrag](../aktuelles/2026-09-29/)
-
-</div>
+<!-- START_NEXT_EVENTS -->
+<!-- END_NEXT_EVENTS -->
 
 !!! tip "Gesamter Terminplan & PDF-Kalender"
     Eine vollständige Übersicht aller Spieltage und Turniere sowie den Terminplan als DIN A4 PDF-Download findest du in unserer **[Terminliste](../verein/termine/)**.
